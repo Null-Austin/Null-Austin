@@ -1,8 +1,5 @@
 ![Profile header](/header.png)
-<!--https://reheader.glitch.me/-->
-Where do we start?... Developer + Founder of [@Austinsdk](https://github.com/austinsdk)!
-
-Also amazing website creator ***(\*cough cough\* [austinsdk](https://austinsdk.me) [null-austin]("https://pages.austinsdk.me))***
+Hello! Hello, I'm a developer who spends my time programming and developing web applications! I'm also a student who exercises new things all the time. Some of my skills include working with Cloudflare, JavaScript, Python, HTML, CSS, React, among many other web tools that I come across. Welcome to my README, and below you can find my contact information! 
 
 ## My Skills! 🥇
 Here are some tools I have used in the past
@@ -27,21 +24,6 @@ Here are some tools I have used in the past
   </a>
 </p>
 
-### Typing Speeds
-*Is this necessary..? Yes*
-<p align="center">
-  <a href="https://monkeytype-readme.com/" src="https://monkeytype-readme.com/"><img src="https://monkeytype-readme.com/generate-svg/Nullaustin/dark_magic_girl?pb=true" /></a>
-</p>
-
-### Music..?
-
-<p align="center" style="color: black; font-size: 2px">
-  <img src="./shh.svg" alt="Shhh, we dont talk about this." />
-  <br>
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31cmq4ipmlck5nohnb3rbzwrzov4&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false" />
-  </a>
-</p>
 
 <!-- ### Contribs (Wait to check out more open source projects that i can help with contribs!)
 <p align="center">
@@ -53,10 +35,12 @@ Here are some tools I have used in the past
   <img src="https://github-readme-stats.vercel.app/api?username=null-austin&theme=vue-dark&show_icons=true&hide_border=false&count_private=true" />
 </p>-->
 
-## Contact me!
- - [Email](mailto:austin@austinsdk.me) /Professional *(Business email, use for buisness inquiries)*
- - [Email](mailto:austin.sdk@gmail.com) /Professional *(Contact email)*
- - [Email](mailto:admoore1310@gmail.com) /Personal *(Main email, use for important issues)*
- - [Hack Club Slack](https://hackclub.slack.com/team/U08SKE8JU5S)
+## Favorite things <3
+- OpenWhispr
+- Probably Stolen
+- Marty Robbins
+- People ;3
 
-<a href="https://github.com/Null-Austin/Null-Austin/blob/main/README.md?plain=1" align="center">GitHub Readme Raw</a>
+
+## Contact me!
+[Feel free to email me!](mailto:admoore1310@gmail.com)
